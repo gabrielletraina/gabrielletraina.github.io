@@ -42,6 +42,7 @@ export const caseStudies = [
     summary: 'An interactive NIL partnership platform prototype for the University of Utah Red Rocks Gymnastics program, built for the Adobe Red Rocks AI Innovation Challenge. The proposed solution focuses on expanding sponsorship opportunities, increasing NIL revenue potential, and simplifying collaboration between student-athletes and brands.',
     overview: 'The platform combines AI-assisted athlete storytelling, sponsor discovery, partnership management, and performance analytics to help athletes showcase their personal brands while enabling sponsors to identify partnership opportunities and evaluate their impact.',
     demoUrl: 'https://www.figma.com/proto/3ToxjGkewjYi7wbMirWNCf/Untitled?node-id=3-3&p=f&t=dLx9mQwLSyXG7lRH-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=3%3A3',
+    repoUrl: 'https://github.com/gabrielletraina/adobe-ai-innovation-challenge',
     presentationUrl: 'https://github.com/gabrielletraina/adobe-ai-innovation-challenge/blob/main/Presentation%20-%20Red%20Rocks.pdf',
     presentationNote: 'Explore the product strategy, proposed NIL revenue opportunities, platform features, and implementation approach behind the Red Rocks NIL platform.',
     cover: 'adobe-competition.jpg',
@@ -90,8 +91,7 @@ export const research = {
 
 export const experiences = [
   { id: 'la-content', role: 'Content Creator', org: 'University of Utah Learning Abroad', date: 'Spring 2026',
-    blurb: 'Created Instagram Reels for University of Utah Learning Abroad during Spring 2026, including day-in-the-life videos from Santiago, Chile, a Patagonia travel video, a budgeting video, and an introduction to the content creator team.',
-    connection: 'This role builds on my work as a Marketing & Outreach Peer Advisor with the same office: the peer advisor role covered outreach and campaigns, and this one focused on creating the content itself.' },
+    blurb: 'Created Instagram Reels for University of Utah Learning Abroad during Spring 2026, including day-in-the-life videos from Santiago, Chile, a Patagonia travel video, a budgeting video, and an introduction to the content creator team.',  },
   { id: 'la-peer-advisor', role: 'Marketing & Outreach Peer Advisor', org: 'University of Utah Learning Abroad', date: '',
     blurb: 'Marketing and outreach campaigns, social media content, event promotions, poster and graphic design, and campus outreach initiatives.',
     highlight: 'Contributed to marketing and outreach initiatives supporting a 58% increase in annual Learning Abroad Fair attendance, from 790 to over 1,250 participants.' },
@@ -102,12 +102,12 @@ export const experiences = [
       'Planned promotional giveaways, executed email marketing campaigns, and coordinated open house events in collaboration with the Marketing Director.',
       'Secured a customer subscription valued at $720 annually through direct sales and relationship building.',
     ] },
-  { id: 'isa-journal', role: 'Marketing Internship', org: 'ISA Journal', date: '',
-    blurb: 'Created study abroad vlogs for ISA Journal in Fall 2024, featuring excursions across Tuscany and Florence, Italy.' },
   { id: 'ciee', role: 'CIEE Leading Change in Latin America Fellowship', org: 'CIEE', date: '',
     tags: ['Digital Storytelling', 'Content Creation', 'International Experience'],
     blurb: 'Created TikTok videos and photo posts as a CIEE fellow in Santiago, Chile, sharing the study abroad experience through a first-month recap, an empanada class, a day trip to Isla Negra, tips for future students, and a last-day reflection.',
     link: { label: 'See more on TikTok', href: 'https://www.tiktok.com/@gabrielletraina4' } },
+  { id: 'isa-journal', role: 'ISA Journal Internship - Video Blogger', org: '', date: '',
+    blurb: 'Created study abroad vlogs for ISA Journal in Fall 2024, featuring excursions across Tuscany and Florence, Italy.' },
 ]
 
 // To add work: copy an item below. expId = which experience it belongs to;
@@ -168,14 +168,14 @@ export const media = [
   pcs('DZsU0gLTSDY', 'pcs-small-business.jpg', 'Small Business. Big heart. Local done right!', 'Reel still of two people at an outdoor open house table with a speaker and product boxes', 'Campaigns'),
   pcs('DMdRr8gpvWy', 'pcs-open-house.jpg', 'PCS Open House', 'Reel still of an outdoor open house tent with people serving food, captioned PCS Open House', 'Campaigns'),
   { id: 'pcs-price-match', expId: 'page-custom', category: 'Graphic Design', type: 'Promotional graphic', title: 'We Price Match', org: 'Page Custom Supply LLC', desc: 'Promotional graphic over a custom kitchen photo: get the best value every time, guaranteed.', ratio: 'aspect-[4/5]', image: 'pcs-price-match.jpg', alt: 'Promotional graphic reading We Price Match, Get the best value every time, guaranteed, with the Page Custom Supply logo over a walnut kitchen', link: '', youtube: '' },
-  // ISA Journal
-  { id: 'isa-1', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Siena Excursion in Tuscany, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024. Gabrielle joins an ISA excursion to Siena in Italy\'s Tuscany region.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: 'cd6T42VQM3I' },
-  { id: 'isa-2', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Boboli Gardens Excursion in Florence, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: 'jV2u0V6O-Ck' },
-  { id: 'isa-3', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Vespa Tour in Tuscany, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: '60BfP2cCVwc' },
   // CIEE fellowship (sorted by views, highest to lowest)
   tt('7611543792860089630', 'photo', 'ciee-5-things.jpg', '5 things I wish I knew before studying abroad in Santiago, Chile', 'Photo post titled 5 things I wish I knew before studying abroad in Santiago, Chile, over an outdoor restaurant patio'),
   tt('7602446774057323806', 'photo', 'ciee-isla-negra.jpg', 'Day trip to Isla Negra with CIEE Santiago, Chile', 'Photo post titled Day trip to Isla Negra with CIEE Santiago, Chile, showing a rocky Pacific coastline'),
   tt('7622661649345957151', 'video', 'ciee-last-day.jpg', 'Last day living in this house', 'Video still of a backyard with a pool, captioned last day living in this house, thank you CIEE Santiago'),
   tt('7604929565634432287', 'photo', 'ciee-first-month.jpg', 'What my first month abroad in Santiago, Chile has looked like', 'Photo post of a sunset over Santiago, Chile, titled What my first month abroad has looked like, with CIEE Study Abroad'),
   tt('7598256194532216094', 'video', 'ciee-empanada-class.jpg', 'Empanada Class', 'Video still of long tables set for an empanada class under a wooden pergola'),
+  // ISA Journal
+  { id: 'isa-1', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Siena Excursion in Tuscany, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024. Gabrielle joins an ISA excursion to Siena in Italy\'s Tuscany region.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: 'cd6T42VQM3I' },
+  { id: 'isa-2', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Boboli Gardens Excursion in Florence, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: 'jV2u0V6O-Ck' },
+  { id: 'isa-3', expId: 'isa-journal', category: 'Video Production', type: 'YouTube video', title: 'Vespa Tour in Tuscany, Italy', org: 'ISA Journal', desc: 'ISA Study Abroad Vlog, Fall 2024.', role: 'Video blogger', ratio: 'aspect-video', image: '', link: '', youtube: '60BfP2cCVwc' },
 ]

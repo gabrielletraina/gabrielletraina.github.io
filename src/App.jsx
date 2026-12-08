@@ -153,7 +153,7 @@ function Projects() {
               <h4 className="mt-5 font-display text-4xl">{c.title}</h4>
               <p className="mt-4 leading-relaxed text-slate2">{c.summary}</p>
               <ul className="mt-4 flex flex-wrap gap-2">{c.features.map((f) => <li key={f.name}><Tag>{f.name}</Tag></li>)}</ul>
-              <div className="mt-6"><Btn solid href={`#/case/${c.id}`}>View Case Study <Icon name="arrow" className="h-4 w-4" /></Btn></div>
+              <div className="mt-6 flex flex-wrap gap-3"><Btn solid href={`#/case/${c.id}`}>View Case Study <Icon name="arrow" className="h-4 w-4" /></Btn>{c.repoUrl && <Btn href={c.repoUrl}><Icon name="github" className="h-4 w-4" /> GitHub</Btn>}</div>
             </div>
           </article>
         ))}
@@ -195,7 +195,7 @@ function Experience({ exp }) {
       <div className="grid gap-6 md:grid-cols-[1fr_1.4fr]">
         <div>
           <h4 className="font-display text-3xl leading-tight">{exp.role}</h4>
-          <p className="mt-1 font-medium text-cobalt">{exp.org}{exp.date && `, ${exp.date}`}</p>
+          <p className="mt-1 font-medium text-cobalt">{[exp.org, exp.date].filter(Boolean).join(', ')}</p>
           {exp.tags && <div className="mt-4 flex flex-wrap gap-2">{exp.tags.map((t) => <Tag key={t}>{t}</Tag>)}</div>}
         </div>
         <div className="space-y-4 text-slate2">
@@ -203,7 +203,6 @@ function Experience({ exp }) {
           {exp.highlight && <p className="rounded-2xl bg-cobalt p-5 font-medium text-paper">{exp.highlight}</p>}
           {exp.bullets && <ul className="list-disc space-y-2 pl-5 text-sm">{exp.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
           {exp.note && <p className="rounded-2xl border border-dashed border-ink/25 p-4 text-sm">{exp.note}</p>}
-          {exp.connection && <p className="border-l-2 border-cobalt pl-4 text-sm">{exp.connection} <a className="font-medium text-cobalt underline" href="#exp-la-peer-advisor" onClick={(e) => { e.preventDefault(); document.getElementById('exp-la-peer-advisor')?.scrollIntoView({ behavior: 'smooth' }) }}>See the peer advisor work</a></p>}
           {exp.link && <a href={exp.link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-semibold text-cobalt underline">{exp.link.label}</a>}
         </div>
       </div>
@@ -290,7 +289,7 @@ function CaseStudy({ id }) {
       <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate2">{c.summary}</p>
       {c.cover && <img src={asset(c.cover)} alt={c.coverAlt} className="mt-8 w-full rounded-3xl ring-1 ring-ink/10" />}
       {c.overview && <section className="mt-10"><h2 className="font-display text-3xl">Project overview</h2><p className="mt-3 max-w-2xl leading-relaxed text-slate2">{c.overview}</p></section>}
-      <div className="mt-6 flex flex-wrap gap-3">{c.presentationUrl && <Btn href={c.presentationUrl}>View presentation (PDF)</Btn>}{c.demoUrl ? <Btn solid href={c.demoUrl}>Explore the live Figma prototype</Btn>  : null}</div>
+      <div className="mt-6 flex flex-wrap gap-3">{c.repoUrl && <Btn href={c.repoUrl}><Icon name="github" className="h-4 w-4" /> View on GitHub</Btn>}{c.presentationUrl && <Btn href={c.presentationUrl}>View presentation (PDF)</Btn>}{c.demoUrl ? <Btn solid href={c.demoUrl}>Explore the live Figma prototype</Btn>  : null}</div>
 
       {c.presentationNote && <p className="mt-4 max-w-2xl text-sm text-slate2">{c.presentationNote}</p>}
       <h2 className="mt-16 font-display text-3xl">Product features</h2>
@@ -319,7 +318,7 @@ export default function App() {
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-paper focus:p-3">Skip to content</a>
       <Nav />
-      <main id="main">{caseId ? <CaseStudy id={caseId} /> : (<><Hero /><About /><Beyond /><Projects /><Creative /><Contact /></>)}</main>
+      <main id="main">{caseId ? <CaseStudy id={caseId} /> : (<><Hero /><About /><Projects /><Creative /><Beyond /><Contact /></>)}</main>
     </>
   )
 }
